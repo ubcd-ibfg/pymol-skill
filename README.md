@@ -20,23 +20,41 @@ When installed, this skill teaches Claude how to:
 
 ## Installation
 
-### As a Claude Skill (`.skill` file)
+### For Claude Desktop / Claude Code
 
-1. Download the latest `pymol-scripting.skill` from the [Releases](#) page
-2. In Claude Desktop or Claude.ai, go to **Settings → Skills**
-3. Click **Install Skill** and select the `.skill` file
+1. Download the latest `pymol-skill.skill` file from the [Releases](https://github.com/ubcd-ibfg/pymol-skill/releases) page
+2. Open **Claude Desktop** or **Claude Code**
+3. Go to **Settings → Skills** (or **⚙️ → Skills**)
+4. Click **Install Skill** and select the downloaded `.skill` file
+5. The skill is now available in all Claude conversations
 
-### From Source (for development)
+### For VS Code (with GitHub Copilot Chat)
+
+VS Code doesn't natively support Claude skills, but you have two options:
+
+**Option A: Use GitHub Copilot Chat Extension**
+- Install [GitHub Copilot Chat](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot-chat) in VS Code
+- This integrates Claude-powered chat into VS Code's editor
+- You can still reference the skill's documentation and generate PyMOL scripts in chat
+- Ask Claude to generate PyMOL scripts directly in the chat
+
+**Option B: Use Cursor IDE** (Recommended for full skill support)
+- Download [Cursor](https://cursor.com), a VS Code-compatible editor with Claude integration
+- Go to **Settings → Skills** in Cursor
+- Install the `.skill` file using the same process as Claude Desktop
+- Full skill support with native integration
+
+### From Source (for Development)
 
 ```bash
-git clone https://github.com/your-username/pymol-scripting-skill.git
-cd pymol-scripting-skill
+git clone https://github.com/ubcd-ibfg/pymol-skill.git
+cd pymol-skill
 ```
 
 To package manually:
 
 ```bash
-tar -czf pymol-scripting.skill pymol-scripting/
+tar -czf pymol-skill.skill .
 ```
 
 Then install the resulting `.skill` file as above.
