@@ -1,0 +1,33 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts
+*.skill
+dist/
+build/
+
+# PyMOL session files
+*.pse
+*.psw
+
+# Rendered images (generated, not tracked)
+*.png
+*.tiff
+*.bmp
+
+# Skill workspace
+*-workspace/
+iteration-*/
